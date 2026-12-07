@@ -1,0 +1,126 @@
+{
+  "profile": {
+    "name": "Faith Businge",
+    "role": "Visual Designer",
+    "greeting": "Hi, I'm Faith Businge.",
+    "intro": "I'm a Visual Designer passionate about turning ideas into visual experiences. Through creativity, exploration, and thoughtful design, I create visuals that communicate, connect, and inspire. I'm constantly learning and discovering new ways to bring ideas to life.",
+    "statement": "I don't just create visuals; I create ways to communicate ideas.",
+    "photo": "",
+    "email": "",
+    "phone": "",
+    "location": "Kigali, Rwanda",
+    "instagram": "",
+    "behance": "",
+    "linkedin": ""
+  },
+  "sections": {
+    "workTitle": "Selected Work",
+    "workIntro": "Typography course projects exploring how letters can carry meaning, rhythm and emotion."
+  },
+  "projects": [
+    {
+      "id": "four-companies",
+      "title": "Four Companies",
+      "category": "Typography · Logotypes",
+      "year": "2026",
+      "description": "Four wordmarks for four imagined brands: Herbora, Bi-Ng-O, Forma and Bloom Beauty. Each name gets its own type treatment to match the character of the business.",
+      "images": ["images/projects/01-four-companies.jpg"]
+    },
+    {
+      "id": "calligram",
+      "title": "Calligram",
+      "category": "Typography · Expressive type",
+      "year": "2026",
+      "description": "“Enjoy every rotation”: the words bend and turn so that the shape of the text acts out its meaning.",
+      "images": ["images/projects/02-calligram.jpg"]
+    },
+    {
+      "id": "girls-talk",
+      "title": "Girls' Talk",
+      "category": "Event design · Poster, social post, invitation",
+      "year": "2026",
+      "description": "A small campaign for a sisterhood gathering: an event poster, a social media post and a printed invitation sharing one visual language.",
+      "images": ["images/projects/03-girls-talk.jpg"]
+    },
+    {
+      "id": "unconventional-alignment",
+      "title": "Unconventional Alignment",
+      "category": "Typography · Layout",
+      "year": "2026",
+      "description": "Breaking the usual rules of alignment with my own name, Businge Intore Faith, setting each word at a different weight, scale and direction.",
+      "images": ["images/projects/04-unconventional-alignment.jpg"]
+    },
+    {
+      "id": "vintage",
+      "title": "Vintage",
+      "category": "Typography · Period style",
+      "year": "2026",
+      "description": "A 25th anniversary announcement in a vintage style, with aged paper texture, ornaments and decorative display lettering.",
+      "images": ["images/projects/05-vintage.jpg"]
+    },
+    {
+      "id": "type-specimen",
+      "title": "Type Specimen",
+      "category": "Typography · Specimen",
+      "year": "2026",
+      "description": "A specimen sheet studying Times New Roman across its styles, with full alphabets and numerals.",
+      "images": ["images/projects/06a-type-specimen.jpg"]
+    },
+    {
+      "id": "editorial-magazine",
+      "title": "Artscape Magazine",
+      "category": "Editorial · 2-page spread",
+      "year": "2026",
+      "description": "A two-page editorial spread for an art and culture magazine, about art as a form of communication and the role culture plays in artistic expression.",
+      "images": ["images/projects/06b-editorial-magazine.jpg"]
+    },
+    {
+      "id": "free-style",
+      "title": "Free Style",
+      "category": "Typography · Lettering",
+      "year": "2026",
+      "description": "Hand-drawn, free-form lettering of the word “ART”.",
+      "images": ["images/projects/07-free-style.jpg"]
+    },
+    {
+      "id": "type-in-an-oval",
+      "title": "Type in an Oval",
+      "category": "Typography · Type on a path",
+      "year": "2026",
+      "description": "A personal statement of faith set on an oval path, so the sentence reads as one continuous loop.",
+      "images": ["images/projects/08-type-in-an-oval.jpg"]
+    },
+    {
+      "id": "image-in-text",
+      "title": "Image Pasted into Text",
+      "category": "Typography · Image and type",
+      "year": "2026",
+      "description": "“Happy” and “Sad” used as windows: photographs placed inside the letterforms give each word its mood.",
+      "images": ["images/projects/09-image-pasted-into-text.jpg"]
+    },
+    {
+      "id": "monogram",
+      "title": "Black & White Monogram",
+      "category": "Identity · Monogram",
+      "year": "2026",
+      "description": "A black and white monogram built from the initials F and B, the starting point of my personal mark.",
+      "images": ["images/projects/10-monogram.jpg"]
+    },
+    {
+      "id": "3d-treatment",
+      "title": "3D Treatment",
+      "category": "Typography · Dimensional type",
+      "year": "2026",
+      "description": "Letterforms given depth and volume, exploring how flat type can be turned into an object.",
+      "images": ["images/projects/11-3d-treatment.jpg"]
+    },
+    {
+      "id": "art-exhibition-poster",
+      "title": "Art Exhibition Poster",
+      "category": "Poster · A3",
+      "year": "2026",
+      "description": "An A3 poster for an art exhibition event, built around the idea that every brush carries a story and that art has no rules.",
+      "images": ["images/projects/12-a3-exhibition-poster.jpg"]
+    }
+  ]
+}
